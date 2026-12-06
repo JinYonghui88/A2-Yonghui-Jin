@@ -1,0 +1,7 @@
+out/
+bin/
+*.class
+.idea/
+.vscode/
+.settings/
+demo-data/
