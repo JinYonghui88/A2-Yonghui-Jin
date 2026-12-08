@@ -44,6 +44,4 @@ The backup demo uses a new temporary directory on each run. It tests a clean res
 
 [Bilingual script and recording workflow](docs/Presentation-guide.docx). The screen cues refer to the source files above. The video and time-tracking evidence are supplied separately by the student.
 
-## Development note
 
-OpenAI Codex assisted with implementation, demonstrations, verification and the presentation draft. Git history records the development session. WakaTime activity and the student's recorded explanation are separate evidence.
